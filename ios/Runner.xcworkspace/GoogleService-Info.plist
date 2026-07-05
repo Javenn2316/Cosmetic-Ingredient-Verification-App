@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBOrysHjvK5XG9mavgMjB9cEiieQd2d_vM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>320854319140</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.javenn.cosmeticIngredientApp</string>
+	<key>PROJECT_ID</key>
+	<string>cosmetic-ingredient-app</string>
+	<key>STORAGE_BUCKET</key>
+	<string>cosmetic-ingredient-app.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:320854319140:ios:3ccad2e4e3b978504cf8b1</string>
+</dict>
+</plist>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320854319140",
+    "project_id": "cosmetic-ingredient-app",
+    "storage_bucket": "cosmetic-ingredient-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320854319140:android:fe03856e1d4dee3e4cf8b1",
+        "android_client_info": {
+          "package_name": "com.javenn.cosmetic_ingredient_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjTh_3qSUtqRopptEM45LUK4a41qR3FOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
